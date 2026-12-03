@@ -1,0 +1,5 @@
+# cmd: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe -X utf8 tools/negctl_font.py deliverables/management-quick-card.docx evidence/negative-control\bad-font-8pt.docx
+# time: 2026-12-04T02:23:03
+patched run to sz=16 (8.0pt): 在籍会员企业数
+saved negative-control docx: evidence/negative-control\bad-font-8pt.docx
+EXIT=0

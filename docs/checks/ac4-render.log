@@ -1,0 +1,6 @@
+# cmd: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe -X utf8 tools/render_pages.py deliverables/management-quick-card.pdf evidence 150
+# time: 2026-12-04T02:23:03
+page=1 png=evidence\page-1.png size=1241x1754 dpi=150
+page=2 png=evidence\page-2.png size=1241x1754 dpi=150
+pages=2
+EXIT=0

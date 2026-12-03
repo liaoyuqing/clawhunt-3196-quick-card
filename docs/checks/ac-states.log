@@ -1,0 +1,15 @@
+AC编号|状态项|期望值|实测值|证据文件
+AC1|正面核心指标数|7|7|docs/checks/ac1-ac3-content.log
+AC1|指标口径句数|7|7|docs/checks/ac1-ac3-content.log
+AC1|虚构示例值数|7|7|docs/checks/ac1-ac3-content.log
+AC1|明细表指向数|7|7|docs/checks/ac1-ac3-content.log
+AC1|反向对照(删一项口径)退出码|1|1|docs/checks/negctl-content.log
+AC2|Agent月报指标读法数|4|4|docs/checks/ac1-ac3-content.log
+AC3|背面风险类型数(含义+动作)|3|3|docs/checks/ac1-ac3-content.log
+AC3|问数示例问法数|5|5|docs/checks/ac1-ac3-content.log
+AC3|使用边界条数|5|5|docs/checks/ac1-ac3-content.log
+AC4|正文最小字号sz(9pt=18)|18|18|docs/checks/ac4-font.log
+AC4|字号违规run数|0|0|docs/checks/ac4-font.log
+AC4|反向对照(8pt字号)退出码|1|1|docs/checks/negctl-font.log
+AC4|PDF页数|2|2|docs/checks/ac4-pdf.log
+AC4|渲染自查页数|2|2|evidence/page-1.png

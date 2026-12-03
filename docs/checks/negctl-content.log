@@ -1,0 +1,26 @@
+# cmd: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe -X utf8 tools/check_content.py evidence/negative-control\bad-content-missing-definition.docx
+# time: 2026-12-04T02:23:04
+AC1|front_metrics_table_on_page1|1|1|PASS
+AC1|metric_count|7|7|PASS
+AC1|metric_names_complete|7|7|PASS
+AC1|definition_sentences|7|6|FAIL
+AC1|fictional_example_values|7|7|PASS
+AC1|drilldown_table_pointers|7|7|PASS
+AC2|agent_table_on_page2|1|1|PASS
+AC2|agent_metric_count|4|4|PASS
+AC2|agent_metric_names|4|4|PASS
+AC2|reading_notes|4|4|PASS
+AC3|risk_table_on_page2|1|1|PASS
+AC3|risk_type_count|3|3|PASS
+AC3|risk_type_names|3|3|PASS
+AC3|risk_meaning|3|3|PASS
+AC3|risk_suggested_action|3|3|PASS
+AC3|sample_question_count|5|5|PASS
+AC3|sample_question_numbering|5|5|PASS
+AC3|sample_question_form|5|5|PASS
+AC3|sample_question_on_renewal|1|1|PASS
+AC3|usage_boundary_count|5|5|PASS
+AC3|usage_boundary_keywords|5|5|PASS
+checks_total=21 failed=1
+RESULT: FAIL
+EXIT=1

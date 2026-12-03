@@ -1,0 +1,10 @@
+# cmd: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe -X utf8 tools/check_card.py evidence/negative-control\bad-font-8pt.docx
+# time: 2026-12-04T02:23:04
+docx=evidence/negative-control\bad-font-8pt.docx
+runs_with_text=86
+explicit_sz_runs=86 style_inherited_runs=0
+min_sz=16 (8.0pt) threshold=18 (9.0pt)
+violations=1
+  VIOLATION sz=16 (8.0pt) text=在籍会员企业数
+RESULT: FAIL
+EXIT=1

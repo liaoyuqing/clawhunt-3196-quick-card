@@ -1,0 +1,185 @@
+{
+ "docx": "deliverables/management-quick-card.docx",
+ "checks": [
+  {
+   "ac": "AC1",
+   "item": "front_metrics_table_on_page1",
+   "expect": 1,
+   "actual": 1,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ac": "AC1",
+   "item": "metric_count",
+   "expect": 7,
+   "actual": 7,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ac": "AC1",
+   "item": "metric_names_complete",
+   "expect": 7,
+   "actual": 7,
+   "ok": true,
+   "detail": "在籍会员企业数;出租率;续约率;活动场次与到场率;新增商机数;商机转化率;新人独立上岗天数"
+  },
+  {
+   "ac": "AC1",
+   "item": "definition_sentences",
+   "expect": 7,
+   "actual": 7,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ac": "AC1",
+   "item": "fictional_example_values",
+   "expect": 7,
+   "actual": 7,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ac": "AC1",
+   "item": "drilldown_table_pointers",
+   "expect": 7,
+   "actual": 7,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ac": "AC2",
+   "item": "agent_table_on_page2",
+   "expect": 1,
+   "actual": 1,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ac": "AC2",
+   "item": "agent_metric_count",
+   "expect": 4,
+   "actual": 4,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ac": "AC2",
+   "item": "agent_metric_names",
+   "expect": 4,
+   "actual": 4,
+   "ok": true,
+   "detail": "采纳率;复核退回率;转人工率;差错数"
+  },
+  {
+   "ac": "AC2",
+   "item": "reading_notes",
+   "expect": 4,
+   "actual": 4,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ac": "AC3",
+   "item": "risk_table_on_page2",
+   "expect": 1,
+   "actual": 1,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ac": "AC3",
+   "item": "risk_type_count",
+   "expect": 3,
+   "actual": 3,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ac": "AC3",
+   "item": "risk_type_names",
+   "expect": 3,
+   "actual": 3,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ac": "AC3",
+   "item": "risk_meaning",
+   "expect": 3,
+   "actual": 3,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ac": "AC3",
+   "item": "risk_suggested_action",
+   "expect": 3,
+   "actual": 3,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ac": "AC3",
+   "item": "sample_question_count",
+   "expect": 5,
+   "actual": 5,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ac": "AC3",
+   "item": "sample_question_numbering",
+   "expect": 5,
+   "actual": 5,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ac": "AC3",
+   "item": "sample_question_form",
+   "expect": 5,
+   "actual": 5,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ac": "AC3",
+   "item": "sample_question_on_renewal",
+   "expect": 1,
+   "actual": 1,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ac": "AC3",
+   "item": "usage_boundary_count",
+   "expect": 5,
+   "actual": 5,
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "ac": "AC3",
+   "item": "usage_boundary_keywords",
+   "expect": 5,
+   "actual": 5,
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "counts": {
+  "ac1_metrics": 7,
+  "ac1_definitions": 7,
+  "ac1_examples": 7,
+  "ac1_table_refs": 7,
+  "ac2_metrics": 4,
+  "ac2_readings": 4,
+  "ac3_risks": 3,
+  "ac3_questions": 5,
+  "ac3_boundaries": 5
+ },
+ "status": "PASS"
+}

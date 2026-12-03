@@ -1,0 +1,9 @@
+# cmd: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe -X utf8 tools/check_card.py deliverables/management-quick-card.docx --json-out docs/checks/card-result.json
+# time: 2026-12-04T02:22:58
+docx=deliverables/management-quick-card.docx
+runs_with_text=86
+explicit_sz_runs=86 style_inherited_runs=0
+min_sz=18 (9.0pt) threshold=18 (9.0pt)
+violations=0
+RESULT: PASS
+EXIT=0

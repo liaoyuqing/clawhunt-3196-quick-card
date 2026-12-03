@@ -1,0 +1,7 @@
+# cmd: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe -X utf8 tools/check_pdf.py deliverables/management-quick-card.pdf --json-out docs/checks/pdf-result.json
+# time: 2026-12-04T02:22:58
+pdf=deliverables/management-quick-card.pdf
+pages=2 expect=2
+page1_size=595.3x841.9pt a4=595.3x841.9pt size_ok=True
+RESULT: PASS
+EXIT=0

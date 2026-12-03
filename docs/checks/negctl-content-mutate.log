@@ -1,0 +1,4 @@
+# cmd: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe -X utf8 tools/negctl_content.py deliverables/management-quick-card.docx evidence/negative-control\bad-content-missing-definition.docx
+# time: 2026-12-04T02:23:04
+cleared definition cell of 出租率, saved: evidence/negative-control\bad-content-missing-definition.docx
+EXIT=0

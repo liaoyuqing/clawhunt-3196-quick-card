@@ -1,0 +1,10 @@
+{
+ "docx": "deliverables/management-quick-card.docx",
+ "runs": 86,
+ "explicit": 86,
+ "min_sz": 18,
+ "threshold": 18,
+ "violations": 0,
+ "violating_text": [],
+ "status": "PASS"
+}

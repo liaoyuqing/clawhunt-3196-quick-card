@@ -1,0 +1,9 @@
+{
+ "pdf": "deliverables/management-quick-card.pdf",
+ "pages": 2,
+ "expect_pages": 2,
+ "width_pt": 595.3,
+ "height_pt": 841.89,
+ "size_ok": true,
+ "status": "PASS"
+}

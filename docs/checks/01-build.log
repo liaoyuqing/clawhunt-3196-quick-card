@@ -1,0 +1,4 @@
+# cmd: C:\Users\Administrator\.venvs\hf-bgm\Scripts\python.exe -X utf8 src/build_card.py deliverables/management-quick-card.docx
+# time: 2026-12-04T02:22:57
+BUILT deliverables/management-quick-card.docx
+EXIT=0
